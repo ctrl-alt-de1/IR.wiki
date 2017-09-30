@@ -62,7 +62,7 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
   ## Windows
 ###     Windows Artifacts Analysis:
 - File Download:
-`Open/Save MRU
+   Open/Save MRU
 Description:
 In the simplest terms, this key tracks files that have
 been opened or saved within a Windows shell
@@ -82,7 +82,8 @@ Interpretation:
 • The “*” key – This subkey tracks the most recent
 files of any extension input in an OpenSave dialog
 • .??? (Three letter extension) – This subkey stores
-file info fro`
+file info from the OpenSave dialog by specific
+extension
     
 
 
