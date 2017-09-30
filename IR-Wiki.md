@@ -3,9 +3,9 @@
 This is a cheatsheet of shortcuts and tips for digital forensics and malware analysis.
 It is a personal repository with handy cheatsheets to use when inspecting a machine for digital artifacts.
 
-# Linux
+## Linux
   
-  # Places to look at:
+  ### Places to look at:
     /etc - primary configurations
     /var/log - equivalent to windows event logs
     /home/$USER - user data, info and config
@@ -48,7 +48,7 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
       authorized_keys – public keys used for logins to here
       id_rsa – private keys used to log in elsewhere
       
-    # Persistence
+    ### Persistence
       Service start-up scripts:
         /etc/inittab, /etc/init.d, /etc/rc.d (traditional)
         /etc/init.conf, /etc/init (Upstart)
@@ -59,7 +59,7 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
     /etc/inetd.conf
     /etc/xinetd.conf, /etc/xinetd.d
     
-  # Windows
+  ## Windows
 
 
 
