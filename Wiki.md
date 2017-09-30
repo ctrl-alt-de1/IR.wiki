@@ -60,6 +60,8 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
     /etc/xinetd.conf, /etc/xinetd.d
     
   ## Windows
-![](IR/Screen Shot 2017-09-30 at 4.45.32 PM.png)
+    ### Windows Artifacts Analysis:
+    #### File Download:
+    
 
 
