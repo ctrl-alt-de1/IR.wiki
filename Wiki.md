@@ -62,11 +62,11 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
   ## Windows
 ###     Windows Artifacts Analysis:
 ###     File Download:
-   - Open/Save MRU
-      In the simplest terms, this key tracks files that have been opened or saved within a Windows shell dialog 
+   - Open/Save MRU:
+      `In the simplest terms, this key tracks files that have been opened or saved within a Windows shell dialog 
       box. 
       This happens to be a big data set, not only including web browsers like Internet Explorer and Firefox, but 
-      also a majority of commonly used applications.
+      also a majority of commonly used applications.`
 
    - Email Attachments
 
