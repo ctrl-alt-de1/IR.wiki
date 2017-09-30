@@ -60,8 +60,8 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
     /etc/xinetd.conf, /etc/xinetd.d
     
   ## Windows
-    ### Windows Artifacts Analysis:
-    #### File Download:
+###     Windows Artifacts Analysis:
+###     File Download:
     
 
 
