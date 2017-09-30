@@ -61,7 +61,7 @@ It is a personal repository with handy cheatsheets to use when inspecting a mach
     
   ## Windows
 ###     Windows Artifacts Analysis:
-###     - File Download:
+- File Download:
     
 
 
